@@ -1,0 +1,1 @@
+We perform eight different queries on the MongoDB collection in order to retrieve the information for rendering the application views.
