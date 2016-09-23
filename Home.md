@@ -1,2 +1,3 @@
 
+# Welcome to the ConnectionProfiler wiki!
 ConnectionProfiler is a Spring application...
